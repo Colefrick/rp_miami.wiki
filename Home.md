@@ -10,4 +10,5 @@ Would you like to contact Cole to suggest an idea or possibly assist in developm
 Send him a message at one of the below social platforms
 
 **Skype:** _Colefrick_
+
 **Eclipse Forums:** [Click Here](http://www.eclipse-darkrp.com/forum_2/index.php?action=profile;u=4)
