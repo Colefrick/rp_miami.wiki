@@ -1,2 +1,0 @@
-# RP_MIAMI Wiki
-***
